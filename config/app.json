@@ -1,6 +1,11 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "APK JB BY ZAMRUD V1",
+  "packageName": "com.web2apk.byzamrud.v1",
+  "orientation": "portrait",
+  "permissions": [
+    "notification",
+    "vibrate",
+    "wifi_state",
+    "wake_lock"
+  ]
 }
